@@ -33,10 +33,11 @@ RestaurantApp - програма для початкового обліку ст
 | 07 | LINQ та обробка колекцій об'єктів | виконано ([Labs/Lab07](Labs/Lab07)) |
 | 08 | Делегати, лямбда-вирази та події | виконано ([Labs/Lab08](Labs/Lab08)) |
 | 09 | Сучасні можливості C# для моделювання даних | виконано ([Labs/Lab09](Labs/Lab09)) |
+| 10 | Обробка винятків та надійність програм | виконано ([Labs/Lab10](Labs/Lab10)) |
 
 ## Запуск
 
 ```
-cd Labs/Lab09/Source
+cd Labs/Lab10/Source
 dotnet run --project RestaurantApp
 ```
