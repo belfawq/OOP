@@ -19,3 +19,18 @@ RestaurantApp - програма для початкового обліку ст
 - Visual Studio Code
 - Git
 - GitHub
+
+## Лабораторні роботи
+
+| № | Тема | Статус |
+|---|---|---|
+| 01 | Створення та організація проєкту | виконано (`RestaurantApp/`) |
+| 02 | Інкапсуляція та керування станом | виконано (`RestaurantApp/`) |
+| 03 | Успадкування та поліморфізм | виконано ([Labs/Lab03](Labs/Lab03)) |
+
+## Запуск
+
+```
+cd Labs/Lab03/Source
+dotnet run --project RestaurantApp
+```
