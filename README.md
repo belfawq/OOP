@@ -30,10 +30,11 @@ RestaurantApp - програма для початкового обліку ст
 | 04 | Інтерфейси та композиція об'єктів | виконано ([Labs/Lab04](Labs/Lab04)) |
 | 05 | Узагальнені типи та методи | виконано ([Labs/Lab05](Labs/Lab05)) |
 | 06 | Generics та колекції .NET | виконано ([Labs/Lab06](Labs/Lab06)) |
+| 07 | LINQ та обробка колекцій об'єктів | виконано ([Labs/Lab07](Labs/Lab07)) |
 
 ## Запуск
 
 ```
-cd Labs/Lab06/Source
+cd Labs/Lab07/Source
 dotnet run --project RestaurantApp
 ```
