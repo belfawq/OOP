@@ -27,10 +27,11 @@ RestaurantApp - програма для початкового обліку ст
 | 01 | Створення та організація проєкту | виконано (`RestaurantApp/`) |
 | 02 | Інкапсуляція та керування станом | виконано (`RestaurantApp/`) |
 | 03 | Успадкування та поліморфізм | виконано ([Labs/Lab03](Labs/Lab03)) |
+| 04 | Інтерфейси та композиція об'єктів | виконано ([Labs/Lab04](Labs/Lab04)) |
 
 ## Запуск
 
 ```
-cd Labs/Lab03/Source
+cd Labs/Lab04/Source
 dotnet run --project RestaurantApp
 ```
